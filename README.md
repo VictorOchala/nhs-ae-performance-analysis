@@ -8,7 +8,7 @@ The analysis covers 2,386 provider-month records across seven NHS regions and id
 
 ## Dashboard
 
-![NHS A&E Performance Dashboard](dashboard.png)
+![NHS A&E Performance Dashboard](Dashboard.png)
 
 [Download the interactive Excel workbook](NHS_AE_Performance_Analysis.xlsx)
 
